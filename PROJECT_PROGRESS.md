@@ -1,5 +1,14 @@
 # Project Progress - SAM_Origin (2026-Q4)
 
+## Q4 release merged into master (SAM_Origin#14) - 2026-12-29
+
+- **PR/status:** [SAM_Origin#14](https://github.com/SAM-BIM/SAM_Origin/pull/14) merged into `master` at `ffe8e60011b8cda737386e6a1305be8beb0b1b87` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`961eb2ac138f98e6719c9d26191d1ebc80dda36c`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** this repository has no build workflow, so nothing was built on `master`.
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 AGENTS.md progress-file correction closeout - 2026-10-12
 
 - SAM-BIM/SAM_Origin#12 merged as `96446010ca946ae322adf835aead380525ddfb1f` (merge commit pinned to approved head `d5c2f4aa09d68d4ae185750ce6ed0e81795307b4`; base `sow/2026-Q4` `11af08455a9885f2b383256a9709c6a9d4bfd0fc`; validated content `1490f22495de596e72aae8e733572dabbd9e495f`). Owner-approved 2026-10-12.
